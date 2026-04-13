@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+
+  --color-primary: #a435f0;
+  --color-primary-foreground: #FFFFFF;
+  
+  --color-secondary: #2d2f31;
+  --color-secondary-foreground: #FFFFFF;
+
+  --color-accent: #f3ca8c;
+  --color-accent-foreground: #000000;
+
+  --color-muted: #6a6f73;
+  --color-border: #d1d7dc;
+}
+
+@layer base {
+  *, ::before, ::after {
+    border-radius: 0 !important;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
